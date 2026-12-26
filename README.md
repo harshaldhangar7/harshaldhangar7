@@ -55,4 +55,4 @@ practical software systems.
 ## Connect
 
 - GitHub: [@harshaldhangar7](https://github.com/harshaldhangar7)
-- LinkedIn: (https://www.linkedin.com/in/harshaldhangar)
+- LinkedIn: https://www.linkedin.com/in/harshaldhangar
