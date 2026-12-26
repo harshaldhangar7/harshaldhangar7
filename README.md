@@ -5,6 +5,7 @@ practical software systems.
 
 ## About Me
 
+- 2+ years of hands-on experience in Cloud and DevOps
 - Working across DevOps, cloud, containers, infrastructure as code, and backend development
 - Building hands-on projects with AWS, Docker, Kubernetes, Terraform, Jenkins, and GitHub Actions
 - Interested in automation, platform engineering, and AI-powered applications
